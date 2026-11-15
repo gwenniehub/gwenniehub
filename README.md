@@ -1,6 +1,6 @@
-# Hi there!
+# Hi there! 👋
 
-My name is _Gwen Nguyen_, a senior at Gettysburg College studying Quantitative Economics and Data Science. I started teaching myself SQL the summer of my sophomore year, without a prior background in Data. My first internship was at Arch Insurance Company as a Cloud and Data Engineer, which set a strong foundation for me to take on similar projects and dig deeper into cloud development and modern tech stacks. 
+My name is _Gwen Nguyen_, a senior at Gettysburg College studying Quantitative Economics and Data Science. I started teaching myself SQL the summer of my sophomore year, without a prior background in Data. My first internship was at Arch Insurance Company as a Cloud and Data Engineer, which set a strong foundation for me to take on similar projects and dig deeper into cloud development and modern tech stacks. 👩🏻‍💻
 
 ## You can reach me at: 
 [LinkedIn](https://www.linkedin.com/in/gwennienguyen) 
@@ -24,7 +24,7 @@ and more coming soon...
   </a>
   &nbsp;
   <a href="https://www.getdbt.com/">
-    <img src="https://cdn.simpleicons.org/dbt/FF694B" alt="dbt" title="dbt" width="40" height="40">
+    <img src="https://img.shields.io/badge/dbt-FF694B?style=for-the-badge&logo=dbt&logoColor=white" alt="dbt" title="dbt" height="32">
   </a>
   &nbsp;
   <a href="https://airflow.apache.org/">
